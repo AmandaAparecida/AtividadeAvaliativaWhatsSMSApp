@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- NOVO CONTATO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtNovoContato"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:hint="Número do telefone"
+            android:inputType="phone"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnAdicionarContato"
+            android:text="+"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- BARRA DE CONVERSAS -->
+    <RecyclerView
+        android:id="@+id/rvConversas"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"/>
+
+    <!-- ÁREA DO CHAT -->
+    <RecyclerView
+        android:id="@+id/rvMensagens"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+    <!-- ENVIO -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtMensagem"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:hint="Mensagem"
+            android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnEnviar"
+            android:text="Enviar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</LinearLayout>
